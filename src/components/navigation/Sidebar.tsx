@@ -12,6 +12,7 @@ import {
   ExclamationTriangleIcon,
   Cog6ToothIcon,
   CreditCardIcon,
+  BellAlertIcon,
 } from "@heroicons/react/24/outline";
 import {
   HomeIcon as HomeSolid,
@@ -21,6 +22,7 @@ import {
   DocumentTextIcon as DocSolid,
   Cog6ToothIcon as CogSolid,
   CreditCardIcon as CreditCardSolid,
+  BellAlertIcon as BellAlertSolid,
 } from "@heroicons/react/24/solid";
 import { cn } from "@/lib/utils";
 import { useEnv, type AppEnv } from "@/context/EnvContext";
@@ -33,6 +35,7 @@ const NAV_ITEMS = [
   { label: "Clients", href: "/clients", icon: UsersIcon, iconActive: UsersSolid },
   { label: "Geographic Coverage", href: "/geographic-coverage", icon: GlobeAltIcon, iconActive: GlobeSolid },
   { label: "Invoice Monitoring", href: "/invoice-monitoring", icon: DocumentTextIcon, iconActive: DocSolid },
+  { label: "Alert Management", href: "/invoice-alerts", icon: BellAlertIcon, iconActive: BellAlertSolid },
   { label: "Pricing & Billing", href: "/pricing-billing/subscriptions", icon: CreditCardIcon, iconActive: CreditCardSolid },
 ];
 
